@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "Kilise Vakti",
+    "slug": "kilise-vakti",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#090D16",
+    "splash": {
+      "backgroundColor": "#090D16",
+      "resizeMode": "contain"
+    },
+    "android": {
+      "package": "com.byg.kilisevakti",
+      "versionCode": 7,
+      "backgroundColor": "#090D16",
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.USE_EXACT_ALARM",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.WAKE_LOCK",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.byg.kilisevakti",
+      "buildNumber": "7",
+      "supportsTablet": true,
+      "backgroundColor": "#090D16",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Yakınınızdaki kiliseleri haritada listelemek ve Kudüs pusulası açısını doğru hesaplamak için konum izni gereklidir."
+      }
+    },
+    "plugins": [
+      "expo-localization",
+      "expo-location",
+      "expo-audio",
+      [
+        "expo-notifications",
+        {
+          "color": "#E5B84B",
+          "sounds": [
+            "./assets/church_bell.ogg"
+          ]
+        }
+      ],
+      "expo-sharing",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableProguardInReleaseBuilds": false,
+            "enableShrinkResourcesInReleaseBuilds": false
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "d5d5c70e-8781-498b-91cf-f38ce1ee0ece"
+      }
+    }
+  }
+}
